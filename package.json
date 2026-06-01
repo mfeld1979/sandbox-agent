@@ -1,0 +1,28 @@
+{
+  "name": "sandbox-agent",
+  "version": "0.1.0",
+  "description": "Let an LLM agent edit your files through a controlled tool surface — in a sandbox draft it can't escape, lint-gated, with a commit only the human can make. No fine-tuning, no runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "llm",
+    "ai",
+    "agent",
+    "tool-use",
+    "guardrails",
+    "human-in-the-loop",
+    "sandbox"
+  ],
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "demo": "node src/demo.ts",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
